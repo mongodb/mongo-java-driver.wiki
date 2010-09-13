@@ -1,1 +1,1 @@
-Please see  http://www.mongodb.org/display/DOCS/Python+Language+Center for full docs.
+Please see  http://www.mongodb.org/display/DOCS/Java+Language+Center for full docs.
