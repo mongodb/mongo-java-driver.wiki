@@ -8,6 +8,7 @@
 * members should start with _
 * members should be package private by default
 * do not use this unless absolutely needed
+
 ```java
 class Foo {
     static public final int CONSTANT = 5;
