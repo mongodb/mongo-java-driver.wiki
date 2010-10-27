@@ -21,5 +21,19 @@ class Foo {
 }
 ```
 
+## Bracing
+```java
+void foo(){
+    if ( true ){
+       print( "yay" );
+    }
+    else if ( true ){
+       print( "boo" );
+    }
+    else {
+       print( "zzz" );
+    }
+```
+
 ## includes
 Currently code use wildcards.  We should not mix and match, so if people want to switch we can vote and switch wholesale
