@@ -1,6 +1,7 @@
 ## Basics
 * No tabs
 * "tab" == 4 spaces
+* When relevant, follow mongo server rules: http://www.mongodb.org/display/DOCS/MongoDB+kernel+code+development+rules
 
 ## Class Structure
 * public static at top
@@ -19,3 +20,6 @@ class Foo {
     int _member; 
 }
 ```
+
+## includes
+Currently code use wildcards.  We should not mix and match, so if people want to switch we can vote and switch wholesale
