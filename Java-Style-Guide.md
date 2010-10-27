@@ -1,9 +1,8 @@
-
-**Basics**
+## Basics
 * No tabs
 * "tab" == 4 spaces
 
-**Class Structure**
+## Class Structure
 * public static at top
 * members at bottom
 * members should start with _
