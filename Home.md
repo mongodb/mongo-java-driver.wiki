@@ -1,4 +1,4 @@
-## Official MongoDB Java Drive Docs
+## Official MongoDB Java Driver Docs
 
 * [[Java Style Guide]]
 * [[Api Docs|http://api.mongodb.org/java/]]
