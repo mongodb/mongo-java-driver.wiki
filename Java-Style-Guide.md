@@ -17,7 +17,7 @@ class Foo {
     public Foo(){
     }
 
-    int _member; 
+    private int _member; 
 }
 ```
 
@@ -33,6 +33,7 @@ void foo(){
     else {
        print( "zzz" );
     }
+}
 ```
 
 ## includes
