@@ -2,6 +2,7 @@
 * No tabs
 * "tab" == 4 spaces
 * When relevant, follow mongo server rules: [[mongo server rules|http://www.mongodb.org/display/DOCS/MongoDB+kernel+code+development+rules]]
+* [[eclipse formatting file|http://github.com/mongodb/mongo-java-driver/blob/master/eclipse-java-code-formatters.xml]]
 
 ## Class Structure
 * public static at top
