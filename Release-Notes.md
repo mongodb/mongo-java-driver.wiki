@@ -5,6 +5,7 @@
 This release fixes many bugs reported against previous versions of the driver, and also introduces many improvements.
 
 Changes include:
+
 * support for Mongo URI. The URI can describe a set of servers with parameters to control the behavior of the driver.
 
 * IDs generated for documents are now unique by class loaders, avoiding possible duplicates in some Java web servers.
