@@ -25,12 +25,13 @@ Changes include:
 
 * The Mongo constructors have been simplified to only perform local initialization. As a result, no more network I/O is attempted in the constructor, and it is always possible to obtain a Mongo Instance even if no server is reachable. This follows the philosophy that constructors should be simple and errors should be handled when actual operations are called. In turn, if an application relied on the constructor throwing an exception, it should be modified.
 
-
 ### Backward Compatibility
 
 * Map/Reduce: the simple M/R method was removed since it is now required to either specify an output collection, or select "INLINE" type.
 
 * GridFS: previously the driver would incorrectly store the "metadata" user-supplied object at the root of the gridfs file object. This has been fixed to store it under the "metadata" field, as described in the gridfs specs. This change is backward breaking for applications that stored metadata with previous drivers.
+
+* The ObjectID class has been refactored to fix several flaws notably for its compareTo() operator. As a result, the underlying BSON encoder/decoder was modified to write/read the ObjectID as big endian, as described by the BSON spec (as opposed to other data written little endian). This enabled to clean up the ObjectID class and improve its behavior. If using auto-generated ObjectID or ones created from String, the change in driver will not be noticeable. But if retrieving a record written with a previous driver and inspecting its machine ID or increment value, they will appear different with the new driver.
 
 ### Tickets
 
@@ -70,3 +71,4 @@ Full ticket information can be seen at <http://jira.mongodb.org>
 * [JAVA-267](http://jira.mongodb.org/browse/JAVA-267) update DBCusor .next() .hasNext() javadoc to say it can throw an exception WAS: MongoInternalException from DBCursor.hasNext() is inappropriate 
 * [JAVA-196](http://jira.mongodb.org/browse/JAVA-196) ReplicaSetStatus does not remove dead nodes automatically 
 * [JAVA-244](http://jira.mongodb.org/browse/JAVA-244) MongoURI for Java Driver should support all speced options (e.g. w, fsync, etc)
+* [JAVA-289](http://jira.mongodb.org/browse/JAVA-289) driver does not allow doc sizes matching the server limit, for both insert and find
