@@ -7,19 +7,12 @@ This release fixes many bugs reported against previous versions of the driver, a
 Changes include:
 
 * support for Mongo URI. The URI can describe a set of servers with parameters to control the behavior of the driver.
-
 * IDs generated for documents are now unique by class loaders, avoiding possible duplicates in some Java web servers.
-
 * replica set improvements: removal of unused servers, detection of passive nodes, support for authentication.
-
 * Map/Reduce: supports the new Mongo 1.8 features, like advanced post-processing on results (replace, merge, reduce, inline).
-
 * resolved IP of servers is now updated every 5min, making it possible to change the IP of mongod servers without restarting the client application.
-
 * several Java properties were added to control the behavior of the driver (slave selection for reads, replica set check interval, etc).
-
 * Javadocs were thoroughly updated and now cover most of the driver.
-
 
 ### Important Notes
 
@@ -28,9 +21,7 @@ Changes include:
 ### Backward Compatibility
 
 * Map/Reduce: the simple M/R method was removed since it is now required to either specify an output collection, or select "INLINE" type.
-
 * GridFS: previously the driver would incorrectly store the "metadata" user-supplied object at the root of the gridfs file object. This has been fixed to store it under the "metadata" field, as described in the gridfs specs. This change is backward breaking for applications that stored metadata with previous drivers.
-
 * The ObjectID class has been refactored to fix several flaws notably for its compareTo() operator. As a result, the underlying BSON encoder/decoder was modified to write/read the ObjectID as big endian, as described by the BSON spec (as opposed to other data written little endian). This enabled to clean up the ObjectID class and improve its behavior. If using auto-generated ObjectID or ones created from String, the change in driver will not be noticeable. But if retrieving a record written with a previous driver and inspecting its machine ID or increment value, they will appear different with the new driver.
 
 ### Tickets
