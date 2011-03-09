@@ -64,3 +64,4 @@ Full ticket information can be seen at <http://jira.mongodb.org>
 * [JAVA-196](http://jira.mongodb.org/browse/JAVA-196) ReplicaSetStatus does not remove dead nodes automatically 
 * [JAVA-244](http://jira.mongodb.org/browse/JAVA-244) MongoURI for Java Driver should support all speced options (e.g. w, fsync, etc)
 * [JAVA-289](http://jira.mongodb.org/browse/JAVA-289) driver does not allow doc sizes matching the server limit, for both insert and find
+* [JAVA-293](http://jira.mongodb.org/browse/JAVA-293) Cursor is not closed after limit is fully fetched from server
