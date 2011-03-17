@@ -24,6 +24,7 @@ Changes include:
 * **GridFS**: previously the driver would incorrectly store the "metadata" user-supplied object at the root of the gridfs file object. This has been fixed to store it under the "metadata" field, as described in the gridfs specs. This change is backward breaking for applications that stored metadata with previous drivers.
 * The **ObjectId** class has been refactored to fix several flaws notably for its compareTo() operator. As a result, the underlying BSON encoder/decoder was modified to write/read the ObjectID as big endian, as described by the BSON spec (as opposed to other data written little endian). This enabled to clean up the ObjectID class and improve its behavior. If using auto-generated ObjectID or ones created from String, the change in driver will not be noticeable. But if retrieving a record written with a previous driver and inspecting its machine ID or increment value, they will appear different with the new driver.
 * The **exception hierarchies** have changed and you should check that you are catching MongoException and not MongoInternalException as that is not thrown in the same places anymore.
+* **findAndModify** now returns the error from the server if no matching documents can be found for the update.
 
 ### Tickets
 
