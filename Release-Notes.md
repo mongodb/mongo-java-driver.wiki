@@ -1,4 +1,17 @@
-## Java Driver 2.5
+## Java Driver 2.5.1 (Mar 23, 2011)
+
+### Overview
+This is a minor release to fix some bugs introduced with other fixes in 2.5; no major functionality has changed.
+
+### Tickets
+
+Full ticket information can be seen at <http://jira.mongodb.org/browse/JAVA/fixforversion/10262>
+
+* [JAVA-278](http://jira.mongodb.org/browse/JAVA-278) findAndModify should not throw exceptions when no docs found
+* [JAVA-301](http://jira.mongodb.org/browse/JAVA-301) replicaset w/auth warnings.
+
+
+## Java Driver 2.5 (Mar 10, 2011)
 
 ### Overview
 
