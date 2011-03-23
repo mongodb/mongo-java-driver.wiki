@@ -1,6 +1,5 @@
 ## Java Driver 2.5.1 (Mar 23, 2011)
 
-### Overview
 This is a minor release to fix some bugs introduced with other fixes in 2.5; no major functionality has changed.
 
 ### Tickets
@@ -12,8 +11,6 @@ Full ticket information can be seen at <http://jira.mongodb.org/browse/JAVA/fixf
 
 
 ## Java Driver 2.5 (Mar 10, 2011)
-
-### Overview
 
 This release fixes many bugs reported against previous versions of the driver, and also introduces many improvements.
 
