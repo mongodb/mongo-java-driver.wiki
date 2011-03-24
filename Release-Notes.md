@@ -1,3 +1,13 @@
+## Java Driver 2.5.1 (Mar 24, 2011)
+
+This is a minor release to fix some bugs introduced with other fixes in 2.5; no major functionality has changed.
+
+### Tickets
+
+Full ticket information can be seen at <http://jira.mongodb.org/browse/JAVA/fixforversion/10265>
+
+* [JAVA-304](http://jira.mongodb.org/browse/JAVA-304) Problems closing cursors with ids < 0
+
 ## Java Driver 2.5.1 (Mar 23, 2011)
 
 This is a minor release to fix some bugs introduced with other fixes in 2.5; no major functionality has changed.
