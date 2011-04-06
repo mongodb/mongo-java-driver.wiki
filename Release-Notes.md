@@ -1,9 +1,21 @@
-## Java Driver 2.5.1 (Mar 24, 2011)
+## Java Driver 2.5.3 (Apr 6, 2011)
 
 This is a minor release to fix some bugs introduced with other fixes in 2.5; no major functionality has changed.
 
 ### Tickets
+Full ticket information can be seen at <http://jira.mongodb.org/browse/JAVA/fixforversion/10272>
 
+* [JAVA-315](http://jira.mongodb.org/browse/JAVA-287) Sometimes connections aren't returned to the pool; pool can be emptied incorrectly
+* [JAVA-287](http://jira.mongodb.org/browse/JAVA-287) TCP_KEEPALIVE option		
+* [JAVA-313](http://jira.mongodb.org/browse/JAVA-313) WriteResult.getLastError().throwOnError() doesn't throw sometimes	
+* [JAVA-318](http://jira.mongodb.org/browse/JAVA-318) Support JMX on similar ServerAddresses
+* [JAVA-312](http://jira.mongodb.org/browse/JAVA-318) JSON support for UUID
+
+## Java Driver 2.5.2 (Mar 24, 2011)
+
+This is a minor release to fix some bugs introduced with other fixes in 2.5; no major functionality has changed.
+
+### Tickets
 Full ticket information can be seen at <http://jira.mongodb.org/browse/JAVA/fixforversion/10265>
 
 * [JAVA-304](http://jira.mongodb.org/browse/JAVA-304) Problems closing cursors with ids < 0
@@ -13,7 +25,6 @@ Full ticket information can be seen at <http://jira.mongodb.org/browse/JAVA/fixf
 This is a minor release to fix some bugs introduced with other fixes in 2.5; no major functionality has changed.
 
 ### Tickets
-
 Full ticket information can be seen at <http://jira.mongodb.org/browse/JAVA/fixforversion/10262>
 
 * [JAVA-278](http://jira.mongodb.org/browse/JAVA-278) findAndModify should not throw exceptions when no docs found
