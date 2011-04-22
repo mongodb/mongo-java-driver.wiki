@@ -5,11 +5,11 @@ This is a minor release to fix some bugs introduced with other fixes in 2.5; no 
 ### Tickets
 Full ticket information can be seen at <http://jira.mongodb.org/browse/JAVA/fixforversion/10272>
 
-* [JAVA-315](http://jira.mongodb.org/browse/JAVA-287) Sometimes connections aren't returned to the pool; pool can be emptied incorrectly
+* [JAVA-315](http://jira.mongodb.org/browse/JAVA-315) Sometimes connections aren't returned to the pool; pool can be emptied incorrectly
 * [JAVA-287](http://jira.mongodb.org/browse/JAVA-287) TCP_KEEPALIVE option		
 * [JAVA-313](http://jira.mongodb.org/browse/JAVA-313) WriteResult.getLastError().throwOnError() doesn't throw sometimes	
 * [JAVA-318](http://jira.mongodb.org/browse/JAVA-318) Support JMX on similar ServerAddresses
-* [JAVA-312](http://jira.mongodb.org/browse/JAVA-318) JSON support for UUID
+* [JAVA-312](http://jira.mongodb.org/browse/JAVA-312) JSON support for UUID
 
 ## Java Driver 2.5.2 (Mar 24, 2011)
 
