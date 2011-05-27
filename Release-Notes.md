@@ -1,3 +1,16 @@
+## Java Driver 2.6 (May 27, 2011)
+
+This releases addresses bug fixes and includes some minor improvements.
+
+### Tickets
+Full ticket information can be seen at <http://jira.mongodb.org/browse/JAVA/fixforversion/10249>
+
+### Breaking Changes
+These are all bug-fixes but may affect your code if you depend on the buggy behavior.
+
+* JSON parser treated int/long values as longs -- reverted back to old behavior of converting to best fit
+* query/DBCursor.hint(DBObject) created an index name; very unlikely to be breaking in any way.
+
 ## Java Driver 2.5.3 (Apr 6, 2011)
 
 This is a minor release to fix some bugs introduced with other fixes in 2.5; no major functionality has changed.
