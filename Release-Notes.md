@@ -1,4 +1,4 @@
-## Java Driver 2.6.1 (June 02, 2011) 
+## Java Driver 2.6.2 (June 02, 2011) 
 
 This release addresses bug fixes only.
 
