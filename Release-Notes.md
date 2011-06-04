@@ -1,3 +1,14 @@
+## Java Driver 2.6.1 (June 02, 2011) 
+
+This release addresses bug fixes only.
+
+* Fixed GridFS file issues stemming from the default default byte[] encoding
+* Unclosed background connections connecting to replicasets (only an issue if not using Mongo as a singleton)
+* Race-condition on Mongo constructor with replicasets
+
+### Tickets
+Full ticket information can be seen at <http://jira.mongodb.org/browse/JAVA/fixforversion/10484>
+
 ## Java Driver 2.6.1 (May 29, 2011) 
 
 This release addresses bug fixes only.
