@@ -1,3 +1,12 @@
+## Java Driver 2.6.3 (June 08, 2011) 
+
+This release addresses bug fixes only.
+
+* Connector does not get started in one of the constructor, so replica set thread is not activated
+
+### Tickets
+Full ticket information can be seen at <http://jira.mongodb.org/browse/JAVA/fixforversion/10486>
+
 ## Java Driver 2.6.2 (June 02, 2011) 
 
 This release addresses bug fixes only.
