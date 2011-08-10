@@ -1,3 +1,7 @@
+## Java Driver 2.6.5 (August 09, 2011)
+
+* JAVA-411: Java Driver 2.6.4 findOne fails when fields are specified but no document is found ( NullPointerException )
+
 ## Java Driver 2.6.4 (August 08, 2011) 
 
 * JAVA-319: JSON parser to not require quotes around keys
