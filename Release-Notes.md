@@ -2,6 +2,9 @@
 
 * JAVA-411: Java Driver 2.6.4 findOne fails when fields are specified but no document is found ( NullPointerException )
 
+### Tickets
+Full ticket information can be seen at <http://jira.mongodb.org/browse/JAVA/fixforversion/10684>
+
 ## Java Driver 2.6.4 (August 08, 2011) 
 
 * JAVA-319: JSON parser to not require quotes around keys
@@ -18,7 +21,7 @@
 * JAVA-395: Date Time values do not preserve milliseconds when serialized to or deserialized from JSON
 
 ### Tickets
-Full ticket information can be seen at [jira](https://jira.mongodb.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project+%3D+JAVA+AND+fixVersion+%3D+%222.6.4%22+AND+status+%3D+Resolved+ORDER+BY+priority+DESC&mode=hide)
+Full ticket information can be seen at <https://jira.mongodb.org/browse/JAVA/fixforversion/10490>
 
 ## Java Driver 2.6.3 (June 08, 2011) 
 
