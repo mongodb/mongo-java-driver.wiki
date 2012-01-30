@@ -1,3 +1,41 @@
+## Java Driver 2.7.3 (January 30, 2012)
+
+* [JAVA-505](http://jira/mongodb.org/browse/JAVA-505): Performance regression due to increased memory allocation
+
+### Tickets
+Full ticket information can be seen at <https://jira.mongodb.org/browse/JAVA/fixforversion/11002>
+
+
+## Java Driver 2.7.2 (November 10, 2011)
+
+* [JAVA-467](http://jira/mongodb.org/browse/JAVA-467): Calling setReadPreference(ReadPreference.SECONDARY) is not reading from secondary servers
+
+### Tickets
+Full ticket information can be seen at <https://jira.mongodb.org/browse/JAVA/fixforversion/10997>
+
+
+## Java Driver 2.7.0 (November 4, 2011)
+
+* [JAVA-439](http://jira/mongodb.org/browse/JAVA-439): Embedded Map allows dot in key names
+* [JAVA-427](http://jira/mongodb.org/browse/JAVA-427): Support ContinueOnError Flag for bulk insert
+* [JAVA-393](http://jira/mongodb.org/browse/JAVA-393): add support for &quot;j&quot; option to WriteConcern
+* [JAVA-333](http://jira/mongodb.org/browse/JAVA-333): Allow bson decoder per operation (find/cusor)
+* [JAVA-404](http://jira/mongodb.org/browse/JAVA-404): Allow inline M/R w/SlaveOk go to secondaries
+* [JAVA-461](http://jira/mongodb.org/browse/JAVA-461): the logic to spread requests around slaves may select a slave over latency limit
+* [JAVA-448](http://jira/mongodb.org/browse/JAVA-448): Tailable Cursor and awaitdata
+* [JAVA-428](http://jira/mongodb.org/browse/JAVA-428): Support new ReadPreference semantics, deprecate SlaveOK
+* [JAVA-459](http://jira/mongodb.org/browse/JAVA-459): smooth the latency measurements
+* [JAVA-425](http://jira/mongodb.org/browse/JAVA-425): Support MongoDB Server 2.0 getLastError Changes (j, w=string/number)
+* [JAVA-462](http://jira/mongodb.org/browse/JAVA-462): GridFSInputFile does not close input streams when constructed by the driver
+* [JAVA-363](http://jira/mongodb.org/browse/JAVA-363): NPE in GridFSFile.validate
+* [JAVA-364](http://jira/mongodb.org/browse/JAVA-364): MapReduceOutput sometimes returns empty results in a replica set when SLAVE_OK=true
+* [JAVA-323](http://jira/mongodb.org/browse/JAVA-323): when executing a command, only top level object returned should be a CommandResult, not sub-objects
+* [JAVA-444](http://jira/mongodb.org/browse/JAVA-444): make ensureIndex first do a read on index collection to see if index exists
+* [JAVA-356](http://jira/mongodb.org/browse/JAVA-356): JSONParseException class not public
+
+### Tickets
+Full ticket information can be seen at <https://jira.mongodb.org/browse/JAVA/fixforversion/10480>
+
 ## Java Driver 2.6.5 (August 09, 2011)
 
 * JAVA-411: Java Driver 2.6.4 findOne fails when fields are specified but no document is found ( NullPointerException )
