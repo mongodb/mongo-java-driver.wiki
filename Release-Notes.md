@@ -1,6 +1,6 @@
 ## Java Driver 2.7.3 (January 30, 2012)
 
-* [JAVA-505](http://jira/mongodb.org/browse/JAVA-505): Performance regression due to increased memory allocation
+* [JAVA-505](http://jira.mongodb.org/browse/JAVA-505): Performance regression due to increased memory allocation
 
 ### Tickets
 Full ticket information can be seen at <https://jira.mongodb.org/browse/JAVA/fixforversion/11002>
