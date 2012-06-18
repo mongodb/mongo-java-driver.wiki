@@ -12,7 +12,7 @@ Highlights:
 * [JAVA-272](https://jira.mongodb.org/browse/JAVA-272): OSGi Manifest is incorrect
 
 ### Tickets
-Full ticket information can be seen at <https://jira.mongodb.org/browse/JAVA/fixforversion/10980>
+Full ticket information can be seen at <https://jira.mongodb.org/secure/ReleaseNote.jspa?projectId=10006&version=10980>
 
 ## Java Driver 2.7.3 (January 30, 2012)
 
