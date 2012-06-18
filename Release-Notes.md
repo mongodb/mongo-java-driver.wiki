@@ -1,3 +1,19 @@
+## Java Driver 2.8.0 (June 18, 2012)
+
+Highlights:
+
+* [JAVA-458](https://jira.mongodb.org/browse/JAVA-458): With slaveOk, query distribution to slaves is not even
+* [JAVA-429](https://jira.mongodb.org/browse/JAVA-429): Allow DBCollections to be modified using raw/binary BSON.
+* [JAVA-509](https://jira.mongodb.org/browse/JAVA-509): ClassMap synchronization is a major source of contention
+* [JAVA-249](https://jira.mongodb.org/browse/JAVA-249): Java Driver cannot connect to "localhost" when mongod is listening only on 127.0.0.1 (or "localhost")
+* [JAVA-488](https://jira.mongodb.org/browse/JAVA-488): Support serialization to Mongo extended JSON format
+* [JAVA-561](https://jira.mongodb.org/browse/JAVA-561): Add getX with default methods for missing values
+* [JAVA-332](https://jira.mongodb.org/browse/JAVA-332): GridFS: Allow seek/reads (get part of a chunk) on stream interface
+* [JAVA-272](https://jira.mongodb.org/browse/JAVA-272): OSGi Manifest is incorrect
+
+### Tickets
+Full ticket information can be seen at <https://jira.mongodb.org/browse/JAVA/fixforversion/10980>
+
 ## Java Driver 2.7.3 (January 30, 2012)
 
 * [JAVA-505](http://jira.mongodb.org/browse/JAVA-505): Performance regression due to increased memory allocation
