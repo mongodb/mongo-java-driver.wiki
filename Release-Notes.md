@@ -1,3 +1,23 @@
+## Java Driver 2.9.0 (August 29, 2012)
+
+Highlights:
+
+* [JAVA-474](https://jira.mongodb.org/browse/JAVA-474): Enhance read preference support.  See [ReadPreference Javadoc](http://api.mongodb.org/java/2.9.0/com/mongodb/ReadPreference.html)
+* [JAVA-381](https://jira.mongodb.org/browse/JAVA-381): Support redundant mongos connections. See [Mongo constructor Javadoc](http://api.mongodb.org/java/2.9.0/com/mongodb/Mongo.html#Mongo(java.util.List\))
+* [JAVA-590](https://jira.mongodb.org/browse/JAVA-590): Helper method for aggregation framework.  See aggregate method in [DBCollection Javadoc](http://api.mongodb.org/java/2.9.0/com/mongodb/DBCollection.html)
+* [JAVA-610](https://jira.mongodb.org/browse/JAVA-610): Make DBCursor finalizer optional and disable it in all cases where there is no cursor maintained on the server. See [MongoOptions Javadoc](http://api.mongodb.org/java/2.9.0/com/mongodb/MongoOptions.html#cursorFinalizerEnabled)
+* [JAVA-613](https://jira.mongodb.org/browse/JAVA-613): Expand connection pool JMX stats to include the current operation being executed by each in use connection.  See [ConnectionPoolStat Javadoc](http://api.mongodb.org/java/2.9.0/com/mongodb/tools/ConnectionPoolStat.html)
+* [JAVA-295](https://jira.mongodb.org/browse/JAVA-295): Support Android platform
+
+###Downloads
+[github](http://github.com/mongodb/mongo-java-driver/downloads) and [maven central](http://central.maven.org/maven2/org/mongodb/mongo-java-driver/2.9.0/)
+
+###Tickets 
+[Jira release notes](https://jira.mongodb.org/secure/ReleaseNote.jspa?projectId=10006&version=11124)
+
+###Docs
+http://api.mongodb.org/java/2.9.0/
+
 ## Java Driver 2.8.0 (June 18, 2012)
 
 Highlights:
