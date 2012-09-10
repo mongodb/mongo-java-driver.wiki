@@ -1,6 +1,6 @@
 ## Java Driver 2.9.1 (September 9, 2012)
 
-Highlights:
+Bugs fixed:
 
 * [JAVA-633](https://jira.mongodb.org/browse/JAVA-633): DBCollection.isCapped() method throws ClassCastException with mongodb-2.2.0
 * [JAVA-635](https://jira.mongodb.org/browse/JAVA-635): SimplePool.permitAcquired method swallows InterruptedException.  See [MongoInterruptedException](http://api.mongodb.org/java/2.9.1/com/mongodb/MongoInterruptedException.html)
