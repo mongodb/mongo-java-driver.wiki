@@ -1,3 +1,25 @@
+## Java Driver 2.9.2 (October 23, 2012)
+
+This is a critical update for anyone running with 2.9.0 or 2.9.1.
+
+Bugs fixed:
+
+* [JAVA-660](https://jira.mongodb.org/browse/JAVA-660): Concurrency issue can cause corrupted messages to be sent to the server
+* [JAVA-641](https://jira.mongodb.org/browse/JAVA-641): JMX registration error
+* [JAVA-658](https://jira.mongodb.org/browse/JAVA-658): DBTCPConnector ignores readprefs for combination of legacy settings 
+* [JAVA-656](https://jira.mongodb.org/browse/JAVA-656): Don't checkMaster on slaveOk queries
+* [JAVA-666](https://jira.mongodb.org/browse/JAVA-666): Don't rely on MXBean
+
+###Downloads
+[github](http://github.com/mongodb/mongo-java-driver/downloads) and [maven central](http://central.maven.org/maven2/org/mongodb/mongo-java-driver/2.9.2/)
+
+###Tickets 
+[Jira release notes](https://jira.mongodb.org/secure/ReleaseNote.jspa?projectId=10006&version=11891)
+
+###Docs
+http://api.mongodb.org/java/2.9.2/
+
+
 ## Java Driver 2.9.1 (September 9, 2012)
 
 Bugs fixed:
