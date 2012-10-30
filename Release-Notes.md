@@ -1,3 +1,21 @@
+## Java Driver 2.9.3 (October 30, 2012)
+
+This is a recommended update for anyone running with 2.9.2.
+
+Bugs fixed:
+
+* [JAVA-680](https://jira.mongodb.org/browse/JAVA-680): Secondary reads on lists of mongos fail until first write
+
+###Downloads
+[github](http://github.com/mongodb/mongo-java-driver/downloads) and [maven central](http://central.maven.org/maven2/org/mongodb/mongo-java-driver/2.9.3/)
+
+###Tickets 
+[Jira release notes](https://jira.mongodb.org/secure/ReleaseNote.jspa?projectId=10006&version=12080)
+
+###Docs
+http://api.mongodb.org/java/2.9.3/
+
+
 ## Java Driver 2.9.2 (October 23, 2012)
 
 This is a critical update for anyone running with 2.9.0 or 2.9.1.
