@@ -1,3 +1,18 @@
+## Java Driver 2.10.0 (November 27, 2012)
+
+Highlights:
+
+* [JAVA-682](https://jira.mongodb.org/browse/JAVA-682): Add MongoClient class as replacement for Mongo class, with a default WriteConcern.ACKNOWLEDGED (see [MongoClient Javadoc](http://api.mongodb.org/java/2.10.0/com/mongodb/MongoClient.html)
+
+###Downloads
+[github](http://github.com/mongodb/mongo-java-driver/downloads) and [maven central](http://central.maven.org/maven2/org/mongodb/mongo-java-driver/2.10.0/)
+
+###Tickets 
+[Jira release notes](https://jira.mongodb.org/secure/ReleaseNote.jspa?projectId=10006&version=11681)
+
+###Docs
+http://api.mongodb.org/java/2.10.0/
+
 ## Java Driver 2.9.3 (October 30, 2012)
 
 This is a recommended update for anyone running with 2.9.2.
