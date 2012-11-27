@@ -2,7 +2,7 @@
 
 Highlights:
 
-* [JAVA-682](https://jira.mongodb.org/browse/JAVA-682): Add MongoClient class as replacement for Mongo class, with a default WriteConcern.ACKNOWLEDGED (see [MongoClient Javadoc](http://api.mongodb.org/java/2.10.0/com/mongodb/MongoClient.html)
+* [JAVA-682](https://jira.mongodb.org/browse/JAVA-682): Add new MongoClient class to supersede existing Mongo class, with a default WriteConcern.ACKNOWLEDGED (see [MongoClient Javadoc](http://api.mongodb.org/java/2.10.0/com/mongodb/MongoClient.html)
 
 ###Downloads
 [github](http://github.com/mongodb/mongo-java-driver/downloads) and [maven central](http://central.maven.org/maven2/org/mongodb/mongo-java-driver/2.10.0/)
