@@ -1,3 +1,18 @@
+## Java Driver 2.10.1 (December 3, 2012)
+
+Bug fixes:
+
+* [JAVA-706](https://jira.mongodb.org/browse/JAVA-706): Aggregate and mapReduce commands sent to mongos break when setting read preference
+
+###Downloads
+[github](http://github.com/mongodb/mongo-java-driver/downloads) and [maven central](http://central.maven.org/maven2/org/mongodb/mongo-java-driver/2.10.1/)
+
+###Tickets 
+[Jira release notes](https://jira.mongodb.org/secure/ReleaseNote.jspa?projectId=10006&version=12288)
+
+###Docs
+http://api.mongodb.org/java/2.10.1/
+
 ## Java Driver 2.10.0 (November 27, 2012)
 
 Highlights:
