@@ -1,10 +1,10 @@
 ## Java Driver 2.11.0-RC1 (March 15, 2013)
 
-New Features:
+### New Features:
 * [JAVA-691](https://jira.mongodb.org/browse/JAVA-691): Authentication enhancements
 * [JAVA-431](https://jira.mongodb.org/browse/JAVA-431): the find() method of GridFS should allow specification of sort criteria
 
-Improvements:
+### Improvements:
 
 * [JAVA-673](https://jira.mongodb.org/browse/JAVA-673): MongoURI should allow configuring default SSL socket factory
 * [JAVA-725](https://jira.mongodb.org/browse/JAVA-725): Deprecate MongoURI, MongoOptions, and Mongo constructors
@@ -20,7 +20,7 @@ Improvements:
 * [JAVA-780](https://jira.mongodb.org/browse/JAVA-780): Expose MongoClientURI constructor for overriding default options
 * [JAVA-785](https://jira.mongodb.org/browse/JAVA-785): Improve logging of socket errors
 
-Bugs fixes:
+### Bugs fixes:
 * [JAVA-595](https://jira.mongodb.org/browse/JAVA-595): With redeploy web app created a ThreadLocal but failed to remove it when the web application was stopped  
 * [JAVA-641](https://jira.mongodb.org/browse/JAVA-641): JMX registration error
 * [JAVA-657](https://jira.mongodb.org/browse/JAVA-657): ReadPrefs ignored for some commands due to case-sensitive comparison
@@ -32,6 +32,9 @@ Bugs fixes:
 * [JAVA-753](https://jira.mongodb.org/browse/JAVA-753): Java Driver sending reads with NEAREST preference to nodes in RECOVERING state
 * [JAVA-772](https://jira.mongodb.org/browse/JAVA-772): If cursor is not found by the server, report in the exception the cursor that was requested
 * [JAVA-787](https://jira.mongodb.org/browse/JAVA-787): DBTCPConnector._checkWriteError () consume a  PoolOutputBuffer not returned to SimplePool
+
+###Downloads
+[maven central](http://central.maven.org/maven2/org/mongodb/mongo-java-driver/2.11.0-RC1/)
 
 ## Java Driver 2.10.1 (December 3, 2012)
 
