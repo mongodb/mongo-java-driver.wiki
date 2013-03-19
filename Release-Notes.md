@@ -1,5 +1,20 @@
 ## Java Driver 2.11.0 (March 19, 2013)
 
+The 2.11.0 Java driver has been released. This release fully supports the MongoDB 2.4 security enhancements, which include:
+
+* Kerberos support
+    * Server documentation is available here:  http://docs.mongodb.org/manual/tutorial/control-access-to-mongodb-with-kerberos-authentication/.
+    * Driver documentation is available here: http://docs.mongodb.org/ecosystem/tutorial/authenticate-with-java-driver/
+* Role-based access control
+    * Server documentation is available here: http://docs.mongodb.org/manual/release-notes/2.4/#role-based-access-control-and-new-privilege-documents
+
+### Downloads
+[maven central](http://central.maven.org/maven2/org/mongodb/mongo-java-driver/2.11.0/) and 
+[driver-downloads.mongodb.org](http://driver-downloads.mongodb.org/java/2.11.0/mongo-java-driver-2.11.0.jar)
+
+###Docs
+http://api.mongodb.org/java/2.11.0/
+
 ### New Features:
 * [JAVA-691](https://jira.mongodb.org/browse/JAVA-691): Authentication enhancements
 * [JAVA-431](https://jira.mongodb.org/browse/JAVA-431): the find() method of GridFS should allow specification of sort criteria
@@ -33,9 +48,6 @@
 * [JAVA-772](https://jira.mongodb.org/browse/JAVA-772): If cursor is not found by the server, report in the exception the cursor that was requested
 * [JAVA-787](https://jira.mongodb.org/browse/JAVA-787): DBTCPConnector._checkWriteError () consume a  PoolOutputBuffer not returned to SimplePool
 
-###Downloads
-[maven central](http://central.maven.org/maven2/org/mongodb/mongo-java-driver/2.11.0/)
-[driver-downloads.mongodb.org](http://driver-downloads.mongodb.org/java/2.11.0/mongo-java-driver-2.11.0.jar)
 
 ## Java Driver 2.10.1 (December 3, 2012)
 
