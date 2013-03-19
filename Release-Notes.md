@@ -1,4 +1,4 @@
-## Java Driver 2.11.0-RC1 (March 15, 2013)
+## Java Driver 2.11.0 (March 19, 2013)
 
 ### New Features:
 * [JAVA-691](https://jira.mongodb.org/browse/JAVA-691): Authentication enhancements
@@ -34,7 +34,8 @@
 * [JAVA-787](https://jira.mongodb.org/browse/JAVA-787): DBTCPConnector._checkWriteError () consume a  PoolOutputBuffer not returned to SimplePool
 
 ###Downloads
-[maven central](http://central.maven.org/maven2/org/mongodb/mongo-java-driver/2.11.0-RC1/)
+[maven central](http://central.maven.org/maven2/org/mongodb/mongo-java-driver/2.11.0/)
+[driver-downloads.mongodb.org](http://driver-downloads.mongodb.org/java/2.11.0/mongo-java-driver-2.11.0.jar)
 
 ## Java Driver 2.10.1 (December 3, 2012)
 
