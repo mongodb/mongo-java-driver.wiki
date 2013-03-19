@@ -1,6 +1,6 @@
 ## Java Driver 2.11.0 (March 19, 2013)
 
-The 2.11.0 Java driver has been released. This release fully supports the MongoDB 2.4 security enhancements, which include:
+The 2.11.0 Java driver fully supports the MongoDB 2.4 security enhancements, which include:
 
 * Kerberos authentication
     * Server documentation is available here:  http://docs.mongodb.org/manual/tutorial/control-access-to-mongodb-with-kerberos-authentication/.
