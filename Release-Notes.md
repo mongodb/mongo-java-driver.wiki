@@ -1,3 +1,20 @@
+## Java Driver 2.11.1 (April 8, 2013)
+
+The 2.11.1 Java driver address two issues from the 2.11.0 release.  It fixes a regression introduced in 2.11.0 that can affect clients that authenticate against sharded clusters.
+
+### Downloads
+[maven central](http://central.maven.org/maven2/org/mongodb/mongo-java-driver/2.11.1/) and 
+[driver-downloads.mongodb.org](http://driver-downloads.mongodb.org/java/2.11.0/mongo-java-driver-2.11.1.jar)
+
+###Docs
+http://api.mongodb.org/java/2.11.1/
+
+### Bugs:
+* [JAVA-793](https://jira.mongodb.org/browse/JAVA-793): Race condition in com.mongodb.DBTCPConnector#authenticate method
+
+### Improvements
+* [JAVA-802](https://jira.mongodb.org/browse/JAVA-802): Use $query and $orderby in query document instead of query and orderby
+
 ## Java Driver 2.11.0 (March 19, 2013)
 
 The 2.11.0 Java driver fully supports the MongoDB 2.4 security enhancements, which include:
@@ -12,7 +29,7 @@ The 2.11.0 Java driver fully supports the MongoDB 2.4 security enhancements, whi
 [maven central](http://central.maven.org/maven2/org/mongodb/mongo-java-driver/2.11.0/) and 
 [driver-downloads.mongodb.org](http://driver-downloads.mongodb.org/java/2.11.0/mongo-java-driver-2.11.0.jar)
 
-###Docs
+### Docs
 http://api.mongodb.org/java/2.11.0/
 
 ### New Features:
