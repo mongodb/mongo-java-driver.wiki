@@ -4,7 +4,7 @@ The 2.11.1 Java driver fixes a regression introduced in 2.11.0 that can affect c
 
 ### Downloads
 [maven central](http://central.maven.org/maven2/org/mongodb/mongo-java-driver/2.11.1/) and 
-[driver-downloads.mongodb.org](http://driver-downloads.mongodb.org/java/2.11.1/mongo-java-driver-2.11.1.jar)
+[driver-downloads.mongodb.org](http://driver-downloads.mongodb.org/java/index.html)
 
 ###Docs
 http://api.mongodb.org/java/2.11.1/
@@ -27,7 +27,7 @@ The 2.11.0 Java driver fully supports the MongoDB 2.4 security enhancements, whi
 
 ### Downloads
 [maven central](http://central.maven.org/maven2/org/mongodb/mongo-java-driver/2.11.0/) and 
-[driver-downloads.mongodb.org](http://driver-downloads.mongodb.org/java/2.11.0/mongo-java-driver-2.11.0.jar)
+[driver-downloads.mongodb.org](http://driver-downloads.mongodb.org/java/index.html)
 
 ### Docs
 http://api.mongodb.org/java/2.11.0/
