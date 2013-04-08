@@ -1,6 +1,6 @@
 ## Java Driver 2.11.1 (April 8, 2013)
 
-The 2.11.1 Java driver address two issues from the 2.11.0 release.  It fixes a regression introduced in 2.11.0 that can affect clients that authenticate against sharded clusters.
+The 2.11.1 Java driver fixes a regression introduced in 2.11.0 that can affect clients that authenticate against sharded clusters.
 
 ### Downloads
 [maven central](http://central.maven.org/maven2/org/mongodb/mongo-java-driver/2.11.1/) and 
