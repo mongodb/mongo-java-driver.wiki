@@ -1,3 +1,23 @@
+## Java Driver 2.11.2 (June 20, 2013)
+
+The 2.11.2 Java is a bug fix release and is a recommended upgrade.
+
+### Downloads
+[maven central](http://central.maven.org/maven2/org/mongodb/mongo-java-driver/2.11.2/) and 
+[driver-downloads.mongodb.org](http://driver-downloads.mongodb.org/java/index.html)
+
+###Docs
+http://api.mongodb.org/java/2.11.2/
+
+### Bugs:
+* [JAVA-401](https://jira.mongodb.org/browse/JAVA-401):  "not master" MongoException when using GridFS with a direction connection to a secondary
+* [JAVA-820](https://jira.mongodb.org/browse/JAVA-820): DBCollection Doesn't Check Keys Contained By Lists
+* [JAVA-847](https://jira.mongodb.org/browse/JAVA-847): Remove call to String.isEmpty() in MongoClientURI
+
+### Improvements:
+* [JAVA-814](https://jira.mongodb.org/browse/JAVA-814): Unable to create a full text index on $**
+* [JAVA-837](https://jira.mongodb.org/browse/JAVA-837): Text-search on secondaries
+
 ## Java Driver 2.11.1 (April 8, 2013)
 
 The 2.11.1 Java driver fixes a regression introduced in 2.11.0 that can affect clients that authenticate against sharded clusters.
