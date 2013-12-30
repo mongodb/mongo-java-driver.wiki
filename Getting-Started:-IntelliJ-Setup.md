@@ -7,15 +7,17 @@ These instructions are for the Mac (sorry) but should work on Linux too.  On Win
 ### Get the code
 Create (or navigate to) the location you want the code to live in
 
-<script src="https://gist.github.com/trishagee/8147124.js"/>
+    $ mkdir ~/Documents/projects/github
+    $ cd ~/Documents/projects/github/
 
 Download the Java Driver code
 
-<script src="https://gist.github.com/trishagee/8147175.js"></script>
+    $ git clone https://github.com/mongodb/mongo-java-driver.git
 
 Navigate into the project and switch to the 3.0.x branch
 
-<script src="https://gist.github.com/trishagee/8147201.js"></script>
+    $ cd mongo-java-driver
+    $ git checkout 3.0.x
 
 ![Command Line commands](https://lh4.googleusercontent.com/-mBT7Ql_VrzI/Ur2KwvZXr-I/AAAAAAAAMEI/pAzztyzn67M/w773-h416-no/CodeComplete.jpg)
 
