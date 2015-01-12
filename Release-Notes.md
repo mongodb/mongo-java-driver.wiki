@@ -1,1 +1,0 @@
-Release notes have all been moved to the Github [Releases](https://github.com/mongodb/mongo-java-driver/releases) page.
