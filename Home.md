@@ -1,3 +1,3 @@
-## Official MongoDB Java Driver Docs
-* [[Getting Started: Setting up IntelliJ|https://github.com/mongodb/mongo-java-driver/wiki/Getting-Started:-IntelliJ-Setup]]
-* More docs at [[http://www.mongodb.org/display/DOCS/Java+Language+Center]]
+For information about the MongoDB Java driver, please visit our [reference documentation|http://mongodb.github.io/mongo-java-driver/].
+
+For developers wishing to make changes to the code, please visit [[Getting Started: Setting up IntelliJ|https://github.com/mongodb/mongo-java-driver/wiki/Getting-Started:-IntelliJ-Setup]].
